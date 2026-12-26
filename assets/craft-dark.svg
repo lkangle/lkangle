@@ -1,0 +1,33 @@
+<svg width="900" height="156" viewBox="0 0 900 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+  </style>
+
+  <!-- Card 1 -->
+  <rect x="1" y="1" width="286" height="154" rx="18" fill="#131722" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.2"/>
+  <rect x="20" y="20" width="96" height="22" rx="11" fill="#FF7B54" fill-opacity="0.15"/>
+  <text x="68" y="34.5" text-anchor="middle" fill="#FF9270" font-size="10.5" font-weight="600" class="mono">01 / NATIVE</text>
+  <text x="20" y="70" fill="#F5F7FA" font-size="16" font-weight="650" class="sans">Lightweight Desktop</text>
+  <text x="20" y="96" fill="#9BA5B7" font-size="12.5" class="sans">Zero-bloat Win11 &amp; Go/Wails apps,</text>
+  <text x="20" y="116" fill="#9BA5B7" font-size="12.5" class="sans">DDC/CI hardware control, near-zero</text>
+  <text x="20" y="136" fill="#9BA5B7" font-size="12.5" class="sans">idle CPU &amp; single-file portability.</text>
+
+  <!-- Card 2 -->
+  <rect x="307" y="1" width="286" height="154" rx="18" fill="#131722" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.2"/>
+  <rect x="326" y="20" width="114" height="22" rx="11" fill="#FFB24D" fill-opacity="0.14"/>
+  <text x="383" y="34.5" text-anchor="middle" fill="#FFC778" font-size="10.5" font-weight="600" class="mono">02 / BROWSER</text>
+  <text x="326" y="70" fill="#F5F7FA" font-size="16" font-weight="650" class="sans">Workflow Extensions</text>
+  <text x="326" y="96" fill="#9BA5B7" font-size="12.5" class="sans">Chrome tooling for design-to-Tailwind,</text>
+  <text x="326" y="116" fill="#9BA5B7" font-size="12.5" class="sans">auto image compression pipelines,</text>
+  <text x="326" y="136" fill="#9BA5B7" font-size="12.5" class="sans">and live network file overrides.</text>
+
+  <!-- Card 3 -->
+  <rect x="613" y="1" width="286" height="154" rx="18" fill="#131722" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.2"/>
+  <rect x="632" y="20" width="106" height="22" rx="11" fill="#74A8FF" fill-opacity="0.14"/>
+  <text x="685" y="34.5" text-anchor="middle" fill="#9CC2FF" font-size="10.5" font-weight="600" class="mono">03 / DESIGN</text>
+  <text x="632" y="70" fill="#F5F7FA" font-size="16" font-weight="650" class="sans">Tactile Interfaces</text>
+  <text x="632" y="96" fill="#9BA5B7" font-size="12.5" class="sans">Liquid-glass themes, zero-CLS layouts,</text>
+  <text x="632" y="116" fill="#9BA5B7" font-size="12.5" class="sans">adaptive dark/light craft &amp; privacy-</text>
+  <text x="632" y="136" fill="#9BA5B7" font-size="12.5" class="sans">first local-only architectures.</text>
+</svg>
