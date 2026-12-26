@@ -28,24 +28,8 @@
       <a href="https://lkangle.github.io/FarSight/"><strong>Live Interactive Showcase ↗</strong></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/lkangle/go-yiya"><strong>go-yiya</strong></a> &nbsp;<code>Go</code> <code>Wails</code><br/>
-      <sub>Lightweight cross-format desktop image compression and conversion utility powered by Go &amp; Wails.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://github.com/lkangle/chrome-image-compress"><strong>chrome-image-compress</strong></a> &nbsp;<code>TypeScript</code> <code>Chrome Ext</code><br/>
       <sub>One-click design-slice compression and CDN upload extension built to streamline frontend asset handoff.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/lkangle/chrome-css-tailwind"><strong>chrome-css-tailwind</strong></a> &nbsp;<code>TypeScript</code> <code>Tailwind</code><br/>
-      <sub>Instant CSS-to-Tailwind CSS utility conversion inside Lanhu &amp; MasterGo design inspection views.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/lkangle/chrome-network-hook"><strong>chrome-network-hook</strong></a> &nbsp;<code>TypeScript</code> <code>DevTools</code><br/>
-      <sub>Lightweight Chrome extension for intercepting and overriding browser network resources during local debugging.</sub>
     </td>
   </tr>
 </table>
